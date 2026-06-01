@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlayTube</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1></h1> PlayTube</h1>
+
+    <div class="player-box">
+        <video id="video"></video>
+
+        <div class="controls">
+            <button id="playPause">▶</button>
+
+            <input type="range" id="progress" value="0">
+
+            <span id="time">0:00 / 0:00</span>
+
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+
+            <select id="speed">
+                <option value="0.5">0.5x</option>
+                <option value="1" selected>1x</option>
+                <option value="1.5">1.5x</option>
+                <option value="2">2x</option>
+            </select>
+
+            <button id="fullscreen">⛶</button>
+        </div>
+    </div>
+
+    <div class="upload-box">
+        <input type="file" id="fileInput" accept="video/*">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
